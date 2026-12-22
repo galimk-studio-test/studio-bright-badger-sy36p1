@@ -170,7 +170,7 @@ body {
 
 h1 {
     margin: 0;
-    color: var(--color-destructive);
+    color: var(--brand-blue);
     font-size: clamp(1.25rem, 6cqi, 2rem);
     font-weight: 650;
     line-height: 1.2;

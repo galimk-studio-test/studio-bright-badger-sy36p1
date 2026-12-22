@@ -2,7 +2,7 @@ import './styles.css';
 
 const app = document.querySelector('#app');
 const heading = document.createElement('h1');
-heading.textContent = 'Studio Two';
+heading.textContent = 'Studio One';
 
 const loadingPanel = document.createElement('section');
 loadingPanel.className = 'state-panel';
@@ -50,7 +50,7 @@ function showState(state) {
 }
 
 function applyThemeColor() {
-    heading.style.color = getComputedStyle(document.documentElement).getPropertyValue('--color-destructive').trim();
+    heading.style.color = getComputedStyle(document.documentElement).getPropertyValue('--brand-blue').trim();
 }
 
 showState('data');
