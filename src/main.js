@@ -2,7 +2,7 @@ import './styles.css';
 
 const app = document.querySelector('#app');
 const heading = document.createElement('h1');
-heading.textContent = 'Recovered';
+heading.textContent = 'Restored';
 
 const loadingPanel = document.createElement('section');
 loadingPanel.className = 'state-panel';
